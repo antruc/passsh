@@ -1,6 +1,6 @@
 # passsh
 
-Bash script for generating passwords and pin codes
+Bash script for generating passwords and pin codes.
 
 # Usage
 
